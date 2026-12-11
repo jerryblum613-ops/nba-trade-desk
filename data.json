@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:11:36Z",
+  "updated": "2026-12-11T03:59:00Z",
   "season": "2026-27",
   "tx": [
     [
@@ -22521,7 +22521,7 @@
       "loc": "New Orleans",
       "color": "0a2240",
       "alt": "b4975a",
-      "record": "7-17",
+      "record": "7-18",
       "players": [
         {
           "id": "4397136",
@@ -22777,7 +22777,7 @@
           "wt": "210 lbs",
           "age": 24,
           "exp": 5,
-          "inj": "Day-To-Day",
+          "inj": "Out",
           "prev": 9187573,
           "c": null,
           "st": [
@@ -22807,7 +22807,7 @@
           "wt": "231 lbs",
           "age": 25,
           "exp": 3,
-          "inj": "Day-To-Day",
+          "inj": "Out",
           "prev": 1955377,
           "c": {
             "sal": 2296271,
@@ -23171,7 +23171,7 @@
       "loc": "Chicago",
       "color": "ce1141",
       "alt": "000000",
-      "record": "8-14",
+      "record": "9-14",
       "players": [
         {
           "id": "5105555",
@@ -23353,7 +23353,7 @@
           "wt": "216 lbs",
           "age": 24,
           "exp": 6,
-          "inj": "Day-To-Day",
+          "inj": null,
           "prev": 25000000,
           "c": {
             "sal": 25000000,
@@ -23784,7 +23784,7 @@
       "loc": "Cleveland",
       "color": "860038",
       "alt": "bc945c",
-      "record": "10-13",
+      "record": "10-14",
       "players": [
         {
           "id": "4066328",
@@ -24063,7 +24063,7 @@
           "wt": "215 lbs",
           "age": 25,
           "exp": 6,
-          "inj": "Out",
+          "inj": null,
           "prev": 46394100,
           "c": {
             "sal": 50105628,
@@ -24204,7 +24204,7 @@
           "wt": "190 lbs",
           "age": 20,
           "exp": 0,
-          "inj": "Day-To-Day",
+          "inj": "Out",
           "prev": null,
           "c": null,
           "st": [
@@ -24353,7 +24353,7 @@
       "loc": "Dallas",
       "color": "0064b1",
       "alt": "bbc4ca",
-      "record": "12-10",
+      "record": "13-10",
       "players": [
         {
           "id": "4593125",
@@ -24482,7 +24482,7 @@
           "wt": "195 lbs",
           "age": 23,
           "exp": 2,
-          "inj": "Day-To-Day",
+          "inj": null,
           "prev": 3991320,
           "c": {
             "sal": 4190520,
@@ -24919,7 +24919,7 @@
           "wt": "230 lbs",
           "age": 28,
           "exp": 8,
-          "inj": "Day-To-Day",
+          "inj": null,
           "prev": 14152174,
           "c": {
             "sal": 19813044,
@@ -25549,7 +25549,7 @@
       "loc": "Detroit",
       "color": "1d428a",
       "alt": "c8102e",
-      "record": "14-8",
+      "record": "15-8",
       "players": [
         {
           "id": "3908845",
@@ -25657,7 +25657,7 @@
           "wt": "205 lbs",
           "age": 33,
           "exp": 8,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 2296274,
           "c": null,
           "st": [
@@ -26013,7 +26013,7 @@
           "wt": "210 lbs",
           "age": 27,
           "exp": 7,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 5335894,
           "c": {
             "sal": 5000000,
@@ -26298,7 +26298,7 @@
           "wt": "230 lbs",
           "age": 36,
           "exp": 15,
-          "inj": null,
+          "inj": "Out",
           "prev": 25892857,
           "c": {
             "sal": 27678571,
@@ -26550,7 +26550,7 @@
           "wt": "195 lbs",
           "age": 34,
           "exp": 11,
-          "inj": "Day-To-Day",
+          "inj": null,
           "prev": 2296274,
           "c": null,
           "st": [
@@ -27296,7 +27296,7 @@
       "loc": "Indiana",
       "color": "0c2340",
       "alt": "ffd520",
-      "record": "9-14",
+      "record": "9-15",
       "players": [
         {
           "id": "4431752",
@@ -27337,7 +27337,7 @@
           "wt": "200 lbs",
           "age": 22,
           "exp": 3,
-          "inj": "Out",
+          "inj": null,
           "prev": 1955377,
           "c": {
             "sal": 2296271,
@@ -28605,7 +28605,7 @@
           "wt": "230 lbs",
           "age": 27,
           "exp": 9,
-          "inj": "Day-To-Day",
+          "inj": "Out",
           "prev": 54126450,
           "c": {
             "sal": 49500000,
@@ -28892,7 +28892,7 @@
           "jersey": "30",
           "ht": "6' 4\"",
           "wt": "209 lbs",
-          "age": 24,
+          "age": 25,
           "exp": 2,
           "inj": null,
           "prev": 0,
@@ -28938,7 +28938,7 @@
           "wt": "197 lbs",
           "age": 28,
           "exp": 6,
-          "inj": "Day-To-Day",
+          "inj": null,
           "prev": 13937574,
           "c": null,
           "st": [
@@ -29140,7 +29140,7 @@
       "loc": "Miami",
       "color": "98002e",
       "alt": "000000",
-      "record": "14-8",
+      "record": "15-8",
       "players": [
         {
           "id": "4066261",
@@ -29188,7 +29188,7 @@
           "wt": "243 lbs",
           "age": 32,
           "exp": 14,
-          "inj": "Day-To-Day",
+          "inj": null,
           "prev": 54126450,
           "c": {
             "sal": 58456566,
@@ -29641,7 +29641,7 @@
           "wt": "220 lbs",
           "age": 36,
           "exp": 16,
-          "inj": "Day-To-Day",
+          "inj": null,
           "prev": 16666667,
           "c": {
             "sal": 17460317,
@@ -29716,7 +29716,7 @@
       "loc": "Milwaukee",
       "color": "00471b",
       "alt": "eee1c6",
-      "record": "5-19",
+      "record": "5-20",
       "players": [
         {
           "id": "5164559",
@@ -29725,7 +29725,7 @@
           "jersey": "15",
           "ht": "6' 10\"",
           "wt": "211 lbs",
-          "age": 19,
+          "age": 20,
           "exp": 0,
           "inj": null,
           "prev": null,
@@ -30201,7 +30201,7 @@
           "wt": "204 lbs",
           "age": 27,
           "exp": 9,
-          "inj": null,
+          "inj": "Out",
           "prev": 3697105,
           "c": null,
           "st": [
@@ -30354,7 +30354,7 @@
           "wt": "230 lbs",
           "age": 20,
           "exp": 2,
-          "inj": null,
+          "inj": "Out",
           "prev": 4201080,
           "c": {
             "sal": 4411200,
@@ -30703,7 +30703,7 @@
           "wt": "185 lbs",
           "age": 26,
           "exp": 7,
-          "inj": "Day-To-Day",
+          "inj": null,
           "prev": 24858622,
           "c": {
             "sal": 26200001,
@@ -30875,7 +30875,7 @@
       "loc": "Brooklyn",
       "color": "000000",
       "alt": "ffffff",
-      "record": "7-15",
+      "record": "8-15",
       "players": [
         {
           "id": "5105626",
@@ -31184,7 +31184,7 @@
           "wt": "230 lbs",
           "age": 24,
           "exp": 2,
-          "inj": null,
+          "inj": "Day-To-Day",
           "prev": null,
           "c": null,
           "st": [
@@ -31504,7 +31504,7 @@
       "loc": "New York",
       "color": "1d428a",
       "alt": "f58426",
-      "record": "12-11",
+      "record": "13-11",
       "players": [
         {
           "id": "4683730",
@@ -31582,7 +31582,7 @@
           "wt": "240 lbs",
           "age": 29,
           "exp": 10,
-          "inj": "Day-To-Day",
+          "inj": "Out",
           "prev": 39568966,
           "c": {
             "sal": 42500000,
@@ -32096,7 +32096,7 @@
       "loc": "Orlando",
       "color": "0150b5",
       "alt": "9ca0a3",
-      "record": "11-10",
+      "record": "11-11",
       "players": [
         {
           "id": "4432573",
@@ -32691,7 +32691,7 @@
       "loc": "Philadelphia",
       "color": "1d428a",
       "alt": "e01234",
-      "record": "18-6",
+      "record": "18-7",
       "players": [
         {
           "id": "4870562",
@@ -32739,7 +32739,7 @@
           "wt": "239 lbs",
           "age": 23,
           "exp": 3,
-          "inj": "Day-To-Day",
+          "inj": null,
           "prev": 1955377,
           "c": {
             "sal": 2296271,
@@ -32959,7 +32959,7 @@
           "jersey": "99",
           "ht": "7' 6\"",
           "wt": "299 lbs",
-          "age": 30,
+          "age": 31,
           "exp": 4,
           "inj": null,
           "prev": null,
@@ -33590,7 +33590,7 @@
           "wt": "206 lbs",
           "age": 30,
           "exp": 10,
-          "inj": null,
+          "inj": "Out",
           "prev": 11000000,
           "c": null,
           "st": [
@@ -33813,7 +33813,7 @@
       "loc": "Portland",
       "color": "e03a3e",
       "alt": "000000",
-      "record": "15-8",
+      "record": "15-9",
       "players": [
         {
           "id": "4683021",
@@ -34002,7 +34002,7 @@
           "wt": "270 lbs",
           "age": 21,
           "exp": 2,
-          "inj": "Out",
+          "inj": null,
           "prev": 4422360,
           "c": {
             "sal": 4643520,
@@ -35277,7 +35277,7 @@
           "wt": "215 lbs",
           "age": 27,
           "exp": 8,
-          "inj": "Day-To-Day",
+          "inj": "Out",
           "prev": 17500000,
           "c": {
             "sal": 17500000,
@@ -35344,7 +35344,7 @@
           "wt": "270 lbs",
           "age": 31,
           "exp": 10,
-          "inj": "Day-To-Day",
+          "inj": "Out",
           "prev": 11000000,
           "c": {
             "sal": 10450000,
@@ -35492,7 +35492,7 @@
           "wt": "240 lbs",
           "age": 22,
           "exp": 4,
-          "inj": null,
+          "inj": "Day-To-Day",
           "prev": 13376880,
           "c": {
             "sal": 16868245,
@@ -36173,7 +36173,7 @@
           "jersey": "13",
           "ht": "6' 11\"",
           "wt": "240 lbs",
-          "age": 23,
+          "age": 24,
           "exp": 0,
           "inj": null,
           "prev": null,
@@ -36554,7 +36554,7 @@
           "wt": "240 lbs",
           "age": 29,
           "exp": 10,
-          "inj": "Out",
+          "inj": null,
           "prev": 46394100,
           "c": {
             "sal": 46113154,
@@ -36786,7 +36786,7 @@
       "loc": "Washington",
       "color": "e31837",
       "alt": "002b5c",
-      "record": "8-15",
+      "record": "9-15",
       "players": [
         {
           "id": "4278129",
@@ -37381,7 +37381,7 @@
       "loc": "Toronto",
       "color": "d91244",
       "alt": "000000",
-      "record": "9-13",
+      "record": "10-13",
       "players": [
         {
           "id": "2993874",
@@ -37459,7 +37459,7 @@
           "wt": "214 lbs",
           "age": 26,
           "exp": 8,
-          "inj": "Out",
+          "inj": null,
           "prev": 27705357,
           "c": {
             "sal": 29616071,
@@ -38088,12 +38088,12 @@
             10.6,
             1.7,
             1.8,
-            47,
-            45.6,
+            47.4,
+            46.4,
             0.5,
             0.9,
             3.7,
-            7.8,
+            7.7,
             1.5,
             2,
             1.2,
@@ -38183,7 +38183,7 @@
           "wt": "195 lbs",
           "age": 29,
           "exp": 8,
-          "inj": "Day-To-Day",
+          "inj": "Out",
           "prev": 8781000,
           "c": {
             "sal": 9220050,
@@ -38488,12 +38488,12 @@
             8.1,
             2.9,
             4.1,
-            39.5,
-            35.2,
+            39.2,
+            34.5,
             0.5,
             0.1,
             2.8,
-            7,
+            7.1,
             1.4,
             1.6,
             1.2,
@@ -38621,7 +38621,7 @@
       "loc": "Charlotte",
       "color": "008ca8",
       "alt": "1d1060",
-      "record": "5-16",
+      "record": "5-17",
       "players": [
         {
           "id": "5176517",
