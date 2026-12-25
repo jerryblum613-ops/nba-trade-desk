@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:29:00Z",
+  "updated": "2026-12-25T17:26:33Z",
   "season": "2026-27",
   "tx": [
     [
@@ -22277,7 +22277,14 @@
           "exp": 5,
           "inj": null,
           "prev": 0,
-          "c": null,
+          "c": {
+            "sal": 2538126,
+            "inV": 2538126,
+            "outV": 2538126,
+            "yrs": 3,
+            "kick": 0,
+            "prev": 0
+          },
           "st": [
             18,
             9.2,
@@ -23267,7 +23274,7 @@
           "wt": "284 lbs",
           "age": 26,
           "exp": 7,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 39446090,
           "c": {
             "sal": 42166510,
@@ -23450,7 +23457,7 @@
           "wt": "206 lbs",
           "age": 20,
           "exp": 2,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 5429520,
           "c": {
             "sal": 5701200,
@@ -23866,7 +23873,7 @@
           "wt": "215 lbs",
           "age": 25,
           "exp": 7,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 18000000,
           "c": {
             "sal": 18000000,
@@ -24870,7 +24877,7 @@
           "wt": "215 lbs",
           "age": 23,
           "exp": 0,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": null,
           "c": null,
           "st": [
@@ -24921,7 +24928,7 @@
           "wt": "220 lbs",
           "age": 28,
           "exp": 7,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 9000000,
           "c": {
             "sal": 9428571,
@@ -25215,7 +25222,7 @@
           "wt": "220 lbs",
           "age": 37,
           "exp": 18,
-          "inj": null,
+          "inj": "Out",
           "prev": 24570000,
           "c": {
             "sal": 25740000,
@@ -25490,7 +25497,7 @@
           "wt": "225 lbs",
           "age": 25,
           "exp": 3,
-          "inj": null,
+          "inj": "Out",
           "prev": 623967,
           "c": null,
           "st": [
@@ -26441,7 +26448,7 @@
           "wt": "185 lbs",
           "age": 38,
           "exp": 18,
-          "inj": null,
+          "inj": "Day-To-Day",
           "prev": 59606817,
           "c": {
             "sal": 62587158,
@@ -26478,7 +26485,7 @@
           "wt": "230 lbs",
           "age": 36,
           "exp": 15,
-          "inj": null,
+          "inj": "Out",
           "prev": 25892857,
           "c": {
             "sal": 27678571,
@@ -27972,7 +27979,7 @@
           "wt": "167 lbs",
           "age": 23,
           "exp": 0,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": null,
           "c": null,
           "st": [
@@ -28361,7 +28368,7 @@
           "wt": "205 lbs",
           "age": 24,
           "exp": 6,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 7000000,
           "c": {
             "sal": 7000000,
@@ -28701,7 +28708,7 @@
           "wt": "188 lbs",
           "age": 19,
           "exp": 0,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": null,
           "c": null,
           "st": [
@@ -28803,7 +28810,7 @@
           "wt": "230 lbs",
           "age": 27,
           "exp": 9,
-          "inj": "Day-To-Day",
+          "inj": "Out",
           "prev": 54126450,
           "c": {
             "sal": 49500000,
@@ -30620,7 +30627,7 @@
           "ht": "6' 10\"",
           "wt": "235 lbs",
           "age": 24,
-          "exp": null,
+          "exp": 2,
           "inj": null,
           "prev": 1272870,
           "c": {
@@ -30660,7 +30667,14 @@
           "exp": 3,
           "inj": null,
           "prev": 2191897,
-          "c": null,
+          "c": {
+            "sal": 3086420,
+            "inV": 3086420,
+            "outV": 3086420,
+            "yrs": 0,
+            "kick": 0,
+            "prev": 2191897
+          },
           "st": [
             16,
             13.6,
@@ -30688,7 +30702,7 @@
           "wt": "203 lbs",
           "age": 29,
           "exp": 9,
-          "inj": null,
+          "inj": "Out",
           "prev": 11990000,
           "c": null,
           "st": null
@@ -30836,7 +30850,7 @@
           "wt": "169 lbs",
           "age": 26,
           "exp": 6,
-          "inj": null,
+          "inj": "Out",
           "prev": 2296274,
           "c": null,
           "st": [
@@ -30866,7 +30880,7 @@
           "wt": "225 lbs",
           "age": 24,
           "exp": 6,
-          "inj": null,
+          "inj": "Day-To-Day",
           "prev": 22500000,
           "c": {
             "sal": 24300000,
@@ -31923,7 +31937,7 @@
           "wt": "194 lbs",
           "age": 34,
           "exp": 13,
-          "inj": "Out",
+          "inj": null,
           "prev": 2296274,
           "c": null,
           "st": [
@@ -32779,7 +32793,7 @@
           "wt": "180 lbs",
           "age": 21,
           "exp": 2,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 2983320,
           "c": {
             "sal": 3132360,
@@ -32969,7 +32983,7 @@
           "wt": "239 lbs",
           "age": 23,
           "exp": 3,
-          "inj": null,
+          "inj": "Day-To-Day",
           "prev": 1955377,
           "c": {
             "sal": 2296271,
@@ -33235,7 +33249,7 @@
           "wt": "250 lbs",
           "age": 41,
           "exp": 24,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 52627153,
           "c": null,
           "st": [
@@ -33882,7 +33896,7 @@
           "id": "3907497",
           "name": "Dejounte Murray",
           "pos": "G",
-          "jersey": "5",
+          "jersey": "4",
           "ht": "6' 4\"",
           "wt": "180 lbs",
           "age": 30,
@@ -34470,7 +34484,7 @@
           "wt": "174 lbs",
           "age": 27,
           "exp": 8,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 39446090,
           "c": {
             "sal": 42166510,
@@ -35833,7 +35847,7 @@
           "wt": "186 lbs",
           "age": 32,
           "exp": 10,
-          "inj": "Out",
+          "inj": null,
           "prev": 18102000,
           "c": {
             "sal": 19550160,
@@ -36147,7 +36161,7 @@
           "id": "4432185",
           "name": "Micah Peavy",
           "pos": "G",
-          "jersey": null,
+          "jersey": "16",
           "ht": "6' 7\"",
           "wt": "220 lbs",
           "age": 25,
@@ -37207,7 +37221,7 @@
           "wt": "253 lbs",
           "age": 33,
           "exp": 15,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 54126450,
           "c": {
             "sal": 58456566,
@@ -37774,7 +37788,7 @@
           "wt": "220 lbs",
           "age": 25,
           "exp": 3,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 1955377,
           "c": {
             "sal": 2296271,
@@ -38199,7 +38213,14 @@
           "exp": 2,
           "inj": null,
           "prev": null,
-          "c": null,
+          "c": {
+            "sal": 2150917,
+            "inV": 2150917,
+            "outV": 0,
+            "yrs": 1,
+            "kick": 0,
+            "prev": null
+          },
           "st": [
             11,
             8.4,
@@ -38557,7 +38578,7 @@
           "ht": "7' 1\"",
           "wt": "233 lbs",
           "age": 23,
-          "exp": null,
+          "exp": 2,
           "inj": "Day-To-Day",
           "prev": null,
           "c": null,
@@ -39035,7 +39056,7 @@
           "wt": "210 lbs",
           "age": 24,
           "exp": 5,
-          "inj": "Out",
+          "inj": "Day-To-Day",
           "prev": 2270735,
           "c": {
             "sal": 2461462,
